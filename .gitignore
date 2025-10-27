@@ -1,0 +1,10 @@
+/.venv
+/dataset
+/lip.mpg
+/lip2.mpg
+/lip3.mp4
+/lip4.webm
+/lip_extraction_debug.png
+/X_lip_frames.npy
+/X_lip_vit.npy
+/y_labels.npy
